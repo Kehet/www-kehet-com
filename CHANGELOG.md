@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.1.28](https://github.com/Kehet/www-kehet-com/compare/v0.1.27...v0.1.28) (2026-12-05)
+
+
+### Bug Fixes
+
+* **deps:** update actions/setup-node digest to 8fccf15 ([#308](https://github.com/Kehet/www-kehet-com/issues/308)) ([8c62649](https://github.com/Kehet/www-kehet-com/commit/8c626494bf9c6611906cba0a126b888c63a9a2ba))
+* **deps:** update dependency vite to v8.4.0 ([#307](https://github.com/Kehet/www-kehet-com/issues/307)) ([3e8654f](https://github.com/Kehet/www-kehet-com/commit/3e8654fea2dd4b0c65797ccd31efe23c3e5b27f1))
+* **deps:** update dependency vite to v8.4.1 ([#310](https://github.com/Kehet/www-kehet-com/issues/310)) ([a82796f](https://github.com/Kehet/www-kehet-com/commit/a82796f8046a319c9e0ebe6c5fd82c4062e75a45))
+
 ## [0.1.27](https://github.com/Kehet/www-kehet-com/compare/v0.1.26...v0.1.27) (2026-11-27)
 
 
