@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.29](https://github.com/Kehet/www-kehet-com/compare/v0.1.28...v0.1.29) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update dependency vite to v8.4.2 ([#311](https://github.com/Kehet/www-kehet-com/issues/311)) ([6ced884](https://github.com/Kehet/www-kehet-com/commit/6ced88471384ffad5264e6e30cb0f0a2f83bc464))
+* **deps:** update googleapis/release-please-action action to v5.0.1 ([#312](https://github.com/Kehet/www-kehet-com/issues/312)) ([6de52b3](https://github.com/Kehet/www-kehet-com/commit/6de52b30d33060209ff4e7d1eca6336bca3adccc))
+
 ## [0.1.28](https://github.com/Kehet/www-kehet-com/compare/v0.1.27...v0.1.28) (2026-12-05)
 
 
