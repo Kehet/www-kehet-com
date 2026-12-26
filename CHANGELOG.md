@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.1.32](https://github.com/Kehet/www-kehet-com/compare/v0.1.31...v0.1.32) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** update actions/create-github-app-token action to v3.5.0 ([#321](https://github.com/Kehet/www-kehet-com/issues/321)) ([d7b576c](https://github.com/Kehet/www-kehet-com/commit/d7b576c968760964f96c3fdc1042da4cd0fa8739))
+* **deps:** update dependency vite to v8.4.5 ([#319](https://github.com/Kehet/www-kehet-com/issues/319)) ([3d220c3](https://github.com/Kehet/www-kehet-com/commit/3d220c39451d9439ec7a8740743336467e6e17c4))
+* **deps:** update googleapis/release-please-action action to v5.0.4 ([#320](https://github.com/Kehet/www-kehet-com/issues/320)) ([151408b](https://github.com/Kehet/www-kehet-com/commit/151408b0be282b71428bdf4a3bfeb4cd6872d026))
+
 ## [0.1.31](https://github.com/Kehet/www-kehet-com/compare/v0.1.30...v0.1.31) (2026-12-18)
 
 
